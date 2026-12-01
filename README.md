@@ -35,8 +35,7 @@ O fluxo incluiu ainda a modelagem preditiva por Random Forest com intervalos de 
   Harmoniza e extrai a série histórica de Evapotranspiração Real (ET) e Evapotranspiração Potencial (PET) a partir do produto MODIS (MOD16A2GF), insumo base para a eficiência no uso da água.
 * **`Script_LSWI_TVDI.js`**  
   Calcula as séries temporais dos índices biofísicos *Land Surface Water Index* (LSWI) e *Temperature Vegetation Dryness Index* (TVDI) para quantificar o estresse hídrico e a retenção de umidade no solo.
-* **`Script_Transicao_MapBiomas.js`**  
-  Processa e padroniza as transições de uso e cobertura do solo (2004–2024) da Coleção 10 do MapBiomas para o bioma Caatinga.
+
 
 ---
 
@@ -44,8 +43,6 @@ O fluxo incluiu ainda a modelagem preditiva por Random Forest com intervalos de 
 
 * **`Framework_Main`**  
   Executa o alinhamento espacial dos rasters de NPP e ET, calcula a métrica de WUE ($\text{NPP}/\text{ET}$), realiza o teste não paramétrico de Mann-Kendall com Z-score pixel a pixel e classifica o território em quatro quadrantes funcionais: Degradação Inicial, Degradação Tardia, Restauração Inicial e Restauração Tardia.
-* **`Analise_de_transicao`**  
-  Realiza a análise zonal quantitativa (*zonal crosstab*) entre os estágios diagnósticos de resiliência e as trajetórias de transição do solo do MapBiomas, gerando tabelas de área (hectares e porcentagens) e gráficos de barras empilhadas.
 * **`Artigo_5_Final`**  
   Calcula séries de anomalias climáticas padronizadas (Z-scores), executa a regressão Random Forest para estimativa da importância dos drivers ambientais (`%IncMSE`) com intervalos de confiança via bootstrap (*Forest Plot*), sobrepõe os limites fundiários e quantifica o gradiente de efeito de borda (distância borda-núcleo).
 
